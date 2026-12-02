@@ -1,0 +1,152 @@
+{
+  "id": "skt-remix-sd",
+  "title": "Storm King's Thunder: Remix em Shadowdark (privado)",
+  "description": "Módulo de mesa para uso privado. Não distribuir.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Carlos Withe (Cacá)",
+      "url": "https://github.com/carloswithe"
+    }
+  ],
+  "url": "https://github.com/carloswithe/skt-remix-sd",
+  "manifest": "https://github.com/carloswithe/skt-remix-sd/releases/latest/download/module.json",
+  "download": "https://github.com/carloswithe/skt-remix-sd/releases/download/v0.1.0/module.zip",
+  "bugs": "https://github.com/carloswithe/skt-remix-sd/issues",
+  "readme": "https://github.com/carloswithe/skt-remix-sd/blob/main/README.md",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.371"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "shadowdark",
+        "type": "system",
+        "compatibility": {
+          "minimum": "4.1.0",
+          "verified": "4.1.2"
+        }
+      }
+    ]
+  },
+  "languages": [],
+  "packs": [
+    {
+      "name": "skt-ato0",
+      "label": "SKT 0: Sessão Zero e Guia",
+      "type": "Adventure",
+      "system": "shadowdark",
+      "path": "packs/skt-ato0",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "skt-ato1",
+      "label": "SKT 1: A Grande Agitação",
+      "type": "Adventure",
+      "system": "shadowdark",
+      "path": "packs/skt-ato1",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "skt-ato2",
+      "label": "SKT 2: Rumores",
+      "type": "Adventure",
+      "system": "shadowdark",
+      "path": "packs/skt-ato2",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "skt-ato3",
+      "label": "SKT 3: Fronteira Selvagem",
+      "type": "Adventure",
+      "system": "shadowdark",
+      "path": "packs/skt-ato3",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "skt-ato4",
+      "label": "SKT 4: Lordes Gigantes",
+      "type": "Adventure",
+      "system": "shadowdark",
+      "path": "packs/skt-ato4",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "skt-ato5",
+      "label": "SKT 5: O Rei Desaparecido",
+      "type": "Adventure",
+      "system": "shadowdark",
+      "path": "packs/skt-ato5",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "skt-ato6",
+      "label": "SKT 6: A Nova Ordning",
+      "type": "Adventure",
+      "system": "shadowdark",
+      "path": "packs/skt-ato6",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "skt-dragoes",
+      "label": "SKT: A Corte das Escamas",
+      "type": "Adventure",
+      "system": "shadowdark",
+      "path": "packs/skt-dragoes",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "skt-mapas-fronteira",
+      "label": "SKT: 100 Mapas da Fronteira",
+      "type": "Scene",
+      "path": "packs/skt-mapas-fronteira",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Storm King's Thunder (Shadowdark)",
+      "sorting": "m",
+      "color": "#3b2a5a",
+      "packs": [
+        "skt-ato0",
+        "skt-ato1",
+        "skt-ato2",
+        "skt-ato3",
+        "skt-ato4",
+        "skt-ato5",
+        "skt-ato6",
+        "skt-dragoes",
+        "skt-mapas-fronteira"
+      ]
+    }
+  ]
+}

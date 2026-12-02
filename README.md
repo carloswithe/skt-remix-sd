@@ -1,0 +1,45 @@
+# Storm King's Thunder: Remix em Shadowdark
+
+Módulo de mesa para Foundry VTT: a aventura *Storm King's Thunder* reorganizada com a estrutura do *Alexandrian Remix*, a pirâmide dos gigantes do deserto, seis arcos de dragão e cem mapas para a Fronteira Selvagem, adaptada para o **Shadowdark RPG**, em português do Brasil.
+
+> **Uso privado.** O pacote contém mapas e tokens oficiais. Não torne este repositório público, não adicione colaboradores e não compartilhe o zip.
+
+| Item | Valor |
+|---|---|
+| ID do módulo | `skt-remix-sd` |
+| Foundry VTT | v14 (referência 14.371) |
+| Sistema | Shadowdark RPG (`shadowdark`, de Muttley) 4.1.2 |
+| Mesa | 4 jogadores, níveis 1 a 10 |
+| Estado atual | Gerado e validado, aguardando teste na mesa |
+
+Este repositório guarda só o manifesto e as releases. O módulo D&D da mesma aventura é o `skt-remix-ptbr`.
+
+## Instalação
+
+No Foundry, em **Módulos de complemento > Instalar módulo**, cole no campo *URL do manifesto*:
+
+```
+https://github.com/carloswithe/skt-remix-sd/releases/latest/download/module.json
+```
+
+O repositório é privado: sem um acesso autenticado ao GitHub, a URL responde *404*. O manifesto aponta o download para o `module.zip` da mesma release, então o método de acesso precisa valer para os dois arquivos.
+
+**Alternativa manual (The Forge):** baixe o `module.zip` na [página de releases](https://github.com/carloswithe/skt-remix-sd/releases) e envie em **My Foundry > Summon Import Wizard**.
+
+Depois, num mundo **Shadowdark**, ative o módulo em **Manage Modules**.
+
+## O que muda em relação ao módulo D&D
+
+Mesmas cenas, mapas, tokens e journals, com fichas e itens do Shadowdark (311 atores e 33 itens), CDs convertidas, tabelas de ação de covil (T-11), teste de encontro (T-12 e macro M-06), journals `JSD` com as regras do Shadowdark e uma página "Shadowdark" no topo dos journals que mudam. Os compêndios ficam na pasta **Storm King's Thunder (Shadowdark)** e só o Mestre os vê.
+
+**Configurações do mundo.** Em **Configurações > Shadowdark**, ligue o rastreio de fontes de luz, o tempo real e a pausa com o jogo (journal `JSD.0`, página "Configurações do mundo").
+
+**Macros.** M-01 relógios, M-02 viagem com teste de encontro, M-03 pista entregue, M-04 versão do lorde (n6, n8, n10), M-05 retirada do dragão, M-06 teste de encontro, M-07 Coração de Ammet.
+
+## Estado
+
+Nada foi aberto no Foundry ainda: trate a primeira abertura de cada ato como teste. O que foi escolha do módulo ou ficou em dúvida está marcado `(conferir)`.
+
+## Créditos e licença
+
+*Storm King's Thunder* e *Dungeons & Dragons* são da Wizards of the Coast. *Shadowdark RPG* é da The Arcane Library. *The Desert Giant's Plan* é de James Introcaso. A estrutura de pistas se inspira em *The Alexandrian Remix*, de Justin Alexander. Este projeto não é oficial, não tem licença de distribuição e existe só para a mesa do autor.
