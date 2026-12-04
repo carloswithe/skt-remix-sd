@@ -10,7 +10,7 @@ Módulo de mesa para Foundry VTT: a aventura *Storm King's Thunder* reorganizada
 | Foundry VTT | v14 (referência 14.371) |
 | Sistema | Shadowdark RPG (`shadowdark`, de Muttley) 4.1.2 |
 | Mesa | 4 jogadores, níveis 1 a 10 |
-| Estado atual | Gerado e validado, aguardando teste na mesa |
+| Estado atual | Versão 0.2.0: módulo completo e compêndio de 200 itens mágicos, validado, aguardando teste na mesa |
 
 Este repositório guarda só o manifesto e as releases. O módulo D&D da mesma aventura é o `skt-remix-ptbr`.
 
@@ -31,6 +31,8 @@ Depois, num mundo **Shadowdark**, ative o módulo em **Manage Modules**.
 ## O que muda em relação ao módulo D&D
 
 Mesmas cenas, mapas, tokens e journals, com fichas e itens do Shadowdark (311 atores e 33 itens), CDs convertidas, tabelas de ação de covil (T-11), teste de encontro (T-12 e macro M-06), journals `JSD` com as regras do Shadowdark e uma página "Shadowdark" no topo dos journals que mudam. Os compêndios ficam na pasta **Storm King's Thunder (Shadowdark)** e só o Mestre os vê.
+
+**Compêndio de itens mágicos (0.2.0).** 200 itens novos (50 de gigantes, 50 de dragões e 100 de Faerûn) no pacote *SKT: Itens Mágicos (200)*, cada um com arte própria, efeitos ativos de bônus (armas, escudos, armaduras e conjuração), pergaminhos e varinhas ligados às magias do sistema e rolagens e testes clicáveis na descrição. Vêm junto 24 tabelas de sorteio no pacote *SKT: Tabelas de Itens Mágicos* (raridade por nível, por raridade e por tema) e o journal `JSD.I` (regras de equilíbrio, uso na campanha e índice por ato).
 
 **Configurações do mundo.** Em **Configurações > Shadowdark**, ligue o rastreio de fontes de luz, o tempo real e a pausa com o jogo (journal `JSD.0`, página "Configurações do mundo").
 
