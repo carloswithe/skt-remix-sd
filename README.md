@@ -10,7 +10,7 @@ Módulo de mesa para Foundry VTT: a aventura *Storm King's Thunder* reorganizada
 | Foundry VTT | v14 (referência 14.371) |
 | Sistema | Shadowdark RPG (`shadowdark`, de Muttley) 4.1.2 |
 | Mesa | 4 jogadores, níveis 1 a 10 |
-| Estado atual | Versão 0.3.0: módulo completo, compêndio de 200 itens mágicos, Sessão 0 de Sir Isteval e a emissária do Culto do Dragão, validado, aguardando teste na mesa |
+| Estado atual | Versão 0.3.1: módulo completo, compêndio de 200 itens mágicos, Sessão 0 de Sir Isteval e a emissária do Culto do Dragão, validado, aguardando teste na mesa |
 
 Este repositório guarda só o manifesto e as releases. O módulo D&D da mesma aventura é o `skt-remix-ptbr`.
 
@@ -35,6 +35,8 @@ Mesmas cenas, mapas, tokens e journals, com fichas e itens do Shadowdark (314 at
 **Compêndio de itens mágicos (0.2.0).** 200 itens novos (50 de gigantes, 50 de dragões e 100 de Faerûn) no pacote *SKT: Itens Mágicos (200)*, cada um com arte própria, efeitos ativos de bônus (armas, escudos, armaduras e conjuração), pergaminhos e varinhas ligados às magias do sistema e rolagens e testes clicáveis na descrição. Vêm junto 24 tabelas de sorteio no pacote *SKT: Tabelas de Itens Mágicos* (raridade por nível, por raridade e por tema) e o journal `JSD.I` (regras de equilíbrio, uso na campanha e índice por ato).
 
 **Sessão 0 e a emissária (0.3.0).** No Ato 0: o journal `JSD.S0` (o chamado de Sir Isteval, com quatro artes), a ficha de Sir Isteval, o Medalhão do sol e o handout `H-S1`. No Ato 1: a emissária do Culto do Dragão substitui os orcs Ear Seekers (página nova no `J1.3`, cena S1-01 atualizada, fichas de Ysolde, Fuligem e da Cria de Pedra Dracônica).
+
+**Só o Mestre vê (0.3.1).** Nenhum journal, item, nota de mapa ou outro material tem permissão para jogadores. Para entregar uma carta ou imagem na mesa, use **Mostrar aos Jogadores**.
 
 **Configurações do mundo.** Em **Configurações > Shadowdark**, ligue o rastreio de fontes de luz, o tempo real e a pausa com o jogo (journal `JSD.0`, página "Configurações do mundo").
 
