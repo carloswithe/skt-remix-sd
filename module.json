@@ -2,7 +2,7 @@
   "id": "skt-remix-sd",
   "title": "Storm King's Thunder: Remix em Shadowdark (privado)",
   "description": "Módulo de mesa para uso privado. Não distribuir.",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "authors": [
     {
       "name": "Carlos Withe (Cacá)",
@@ -11,7 +11,7 @@
   ],
   "url": "https://github.com/carloswithe/skt-remix-sd",
   "manifest": "https://github.com/carloswithe/skt-remix-sd/releases/latest/download/module.json",
-  "download": "https://github.com/carloswithe/skt-remix-sd/releases/download/v0.4.0/module.zip",
+  "download": "https://github.com/carloswithe/skt-remix-sd/releases/download/v0.5.0/module.zip",
   "bugs": "https://github.com/carloswithe/skt-remix-sd/issues",
   "readme": "https://github.com/carloswithe/skt-remix-sd/blob/main/README.md",
   "compatibility": {
@@ -150,6 +150,17 @@
         "PLAYER": "NONE",
         "ASSISTANT": "OWNER"
       }
+    },
+    {
+      "name": "skt-npcs-faerun",
+      "label": "SKT: NPCs de Faerûn",
+      "type": "Actor",
+      "system": "shadowdark",
+      "path": "packs/skt-npcs-faerun",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "packFolders": [
@@ -168,7 +179,8 @@
         "skt-dragoes",
         "skt-mapas-fronteira",
         "skt-itens-magicos",
-        "skt-itens-tabelas"
+        "skt-itens-tabelas",
+        "skt-npcs-faerun"
       ]
     }
   ]
