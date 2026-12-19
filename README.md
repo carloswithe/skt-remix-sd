@@ -10,7 +10,7 @@ Módulo de mesa para Foundry VTT: a aventura *Storm King's Thunder* reorganizada
 | Foundry VTT | v14 (referência 14.371) |
 | Sistema | Shadowdark RPG (`shadowdark`, de Muttley) 4.1.2 |
 | Mesa | 4 jogadores, níveis 1 a 10 |
-| Estado atual | Versão 0.5.2: módulo completo, compêndio de 200 itens mágicos, Sessão 0 de Sir Isteval, a emissária do Culto do Dragão, os Laços da Estrada e 206 NPCs de Faerûn, validado, aguardando teste na mesa |
+| Estado atual | Versão 0.7.0: módulo completo, compêndio de 200 itens mágicos, Sessão 0 de Sir Isteval, a emissária do Culto do Dragão, os Laços da Estrada, 206 NPCs de Faerûn, 217 vistas dos lugares e 800 dádivas, validado, aguardando teste na mesa |
 
 Este repositório guarda só o manifesto e as releases. O módulo D&D da mesma aventura é o `skt-remix-ptbr`.
 
@@ -22,7 +22,7 @@ No Foundry, em **Módulos de complemento > Instalar módulo**, cole no campo *UR
 https://github.com/carloswithe/skt-remix-sd/releases/latest/download/module.json
 ```
 
-O repositório é privado: sem um acesso autenticado ao GitHub, a URL responde *404*. O manifesto aponta o download para o `module.zip` da mesma release, então o método de acesso precisa valer para os dois arquivos.
+O manifesto aponta o download para o `module.zip` da mesma release. Atenção: este repositório está público no GitHub e o zip contém mapas e tokens oficiais, que não devem ser redistribuídos.
 
 **Alternativa manual (The Forge):** baixe o `module.zip` na [página de releases](https://github.com/carloswithe/skt-remix-sd/releases) e envie em **My Foundry > Summon Import Wizard**.
 
@@ -41,6 +41,10 @@ Mesmas cenas, mapas, tokens e journals, com fichas e itens do Shadowdark (314 at
 **Laços da Estrada (0.4.0).** No Ato 0: o journal `JSD.L` (regra de criação de vínculos entre os personagens), as tabelas `T-13` a `T-15` (1d20: a relação, a peculiaridade e o momento que marcou) e um aviso na Parte 4 do `JSD.S0`. Reimportar o Ato 0 num mundo que já o usa sobrescreve o que veio dele, inclusive o Painel de Relógios: anote os relógios antes.
 
 **NPCs de Faerûn (0.5.2).** Pacote *SKT: NPCs de Faerûn* com 206 atores do Shadowdark em 15 pastas (por região e papel na campanha). Cada ficha tem notas com quem é, aparência, tramas, região e uso na mesa, ajuste de nível onde o NPC difere da ficha base e token ligado ao ator. Os 6 NPCs autorais ficam na pasta "Personagens autorais". Todos têm retrato e token redondo: 198 com arte nova e os 8 icônicos (Bruenor, Jarlaxle, Volo, Xanathar, Elminster, Drizzt, Jaheira e Minsc) com arte fornecida por mim. O que ficou em dúvida está marcado `(conferir)`.
+
+**Vistas dos lugares (0.6.0).** Pacote *SKT: Vistas dos Lugares* com 217 vistas em 4:3, cada uma com a página de imagem e a página "Para ler" (só do Mestre), mais o índice `JSD.V` e a macro M-09 "Mostrar vista", que mostra só a imagem aos jogadores.
+
+**Dádivas (0.7.0).** Pacote *SKT: Dádivas (800)*, com 800 dádivas de dragões (10 subgrupos), gigantes (6) e Faerûn (4), todas com arte própria, em 83 pastas (grupo, subgrupo e Tier). São itens do tipo Dádiva (Boon) do sistema: bênçãos, juramentos e segredos aparecem cada um na seção certa da ficha quando você arrasta a dádiva para o personagem. O pacote *SKT: Tabelas de Dádivas* traz 60 tabelas (d20 no Tier 1, d12 no Tier 2, d8 no Tier 3) que ligam à dádiva e à arte. O journal `JSD.D`, no Ato 0, traz as regras de uso, o equilíbrio por Tier, os doadores e os links das tabelas. Os efeitos ficam só na descrição (nenhum efeito ativo). Em 120 dádivas as magias citadas são links para o compêndio do sistema.
 
 **Configurações do mundo.** Em **Configurações > Shadowdark**, ligue o rastreio de fontes de luz, o tempo real e a pausa com o jogo (journal `JSD.0`, página "Configurações do mundo").
 
